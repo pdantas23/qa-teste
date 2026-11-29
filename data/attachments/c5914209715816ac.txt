@@ -1,0 +1,6 @@
+2026-11-29 14:52:13.598 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 582386, 'name': 'Maya', 'status': 'available', 'photoUrls': ['https://dummyimage.com/455x743'], 'category': {'id': 4, 'name': 'optio'}, 'tags': [{'id': 39, 'name': 'officiis'}]}
+2026-11-29 14:52:13.971 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (370.9ms)
+2026-11-29 14:52:13.972 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/582386 | payload: None
+2026-11-29 14:52:14.039 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/582386 → 200 (66.0ms)
+2026-11-29 14:52:14.041 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/582386 | payload: None
+2026-11-29 14:52:14.108 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/582386 → 200 (65.5ms)

@@ -1,0 +1,2 @@
+2026-11-29 14:52:13.600 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 240807, 'name': 'Mirella', 'status': 'available', 'photoUrls': ['https://dummyimage.com/360x323'], 'category': {'id': 4, 'name': 'enim'}, 'tags': [{'id': 94, 'name': 'tenetur'}]}
+2026-11-29 14:52:13.971 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (369.5ms)
