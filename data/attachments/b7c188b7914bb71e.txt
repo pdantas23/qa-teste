@@ -1,0 +1,7 @@
+2026-11-30 17:59:32.458 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 516960, 'name': 'Theo', 'status': 'available', 'photoUrls': ['https://placekittens.com/118/944'], 'category': {'id': 5, 'name': 'nobis'}, 'tags': [{'id': 1, 'name': 'earum'}]}
+2026-11-30 17:59:32.482 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (22.8ms)
+2026-11-30 17:59:32.483 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/516960 | payload: None
+2026-11-30 17:59:32.506 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/516960 → 200 (22.6ms)
+2026-11-30 17:59:32.506 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/516960 | payload: None
+2026-11-30 17:59:32.530 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/516960 → 404 (23.1ms)
+2026-11-30 17:59:32.530 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

@@ -1,0 +1,4 @@
+2026-11-30 17:59:32.403 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 725453, 'name': 'Eduarda', 'status': 'available', 'photoUrls': ['https://picsum.photos/751/308'], 'category': {'id': 7, 'name': 'occaecati'}, 'tags': [{'id': 98, 'name': 'blanditiis'}]}
+2026-11-30 17:59:32.427 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (23.0ms)
+2026-11-30 17:59:32.427 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/725453 | payload: None
+2026-11-30 17:59:32.451 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/725453 → 200 (22.8ms)
