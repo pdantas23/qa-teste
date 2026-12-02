@@ -1,0 +1,2 @@
+2026-12-02 00:51:54.340 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 613223, 'name': 'Emanuel', 'status': 'available', 'photoUrls': ['https://placekittens.com/96/722'], 'category': {'id': 2, 'name': 'excepturi'}, 'tags': [{'id': 27, 'name': 'magni'}]}
+2026-12-02 00:51:54.504 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (162.3ms)
