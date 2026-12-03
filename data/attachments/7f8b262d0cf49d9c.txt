@@ -1,4 +1,0 @@
-2026-12-02 00:51:54.525 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 296313, 'name': 'Larissa', 'status': 'available', 'photoUrls': ['https://placekittens.com/136/1002'], 'category': {'id': 5, 'name': 'error'}, 'tags': [{'id': 88, 'name': 'itaque'}]}
-2026-12-02 00:51:54.533 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (7.6ms)
-2026-12-02 00:51:54.533 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/296313 | payload: None
-2026-12-02 00:51:54.541 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/296313 → 200 (7.4ms)

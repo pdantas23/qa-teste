@@ -1,4 +1,0 @@
-2026-12-02 00:51:54.509 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 903991, 'name': 'João Lucas', 'status': 'available', 'photoUrls': ['https://picsum.photos/764/863'], 'category': {'id': 6, 'name': 'officia'}, 'tags': [{'id': 68, 'name': 'eaque'}]}
-2026-12-02 00:51:54.518 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (7.7ms)
-2026-12-02 00:51:54.518 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/903991 | payload: None
-2026-12-02 00:51:54.526 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/903991 → 200 (7.4ms)

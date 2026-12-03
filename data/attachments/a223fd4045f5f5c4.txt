@@ -1,0 +1,8 @@
+2026-12-03 06:00:13.878 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 740745, 'name': 'Eloah', 'status': 'available', 'photoUrls': ['https://dummyimage.com/541x767'], 'category': {'id': 4, 'name': 'mollitia'}, 'tags': [{'id': 54, 'name': 'earum'}]}
+2026-12-03 06:00:13.945 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (66.1ms)
+2026-12-03 06:00:13.945 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 103866, 'petId': 740745, 'quantity': 1, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-03 06:00:14.012 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (65.9ms)
+2026-12-03 06:00:14.013 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/103866 | payload: None
+2026-12-03 06:00:14.080 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/103866 → 200 (65.9ms)
+2026-12-03 06:00:14.080 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/740745 | payload: None
+2026-12-03 06:00:14.146 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/740745 → 200 (66.0ms)

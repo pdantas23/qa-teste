@@ -1,6 +1,0 @@
-2026-12-02 00:51:54.329 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 769023, 'name': 'Diogo', 'status': 'available', 'photoUrls': ['https://placekittens.com/363/483'], 'category': {'id': 9, 'name': 'veritatis'}, 'tags': [{'id': 21, 'name': 'ipsam'}]}
-2026-12-02 00:51:54.503 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (172.9ms)
-2026-12-02 00:51:54.504 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/769023 | payload: None
-2026-12-02 00:51:54.513 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/769023 → 200 (7.5ms)
-2026-12-02 00:51:54.515 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/769023 | payload: None
-2026-12-02 00:51:54.524 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/769023 → 200 (8.2ms)

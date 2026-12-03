@@ -1,8 +1,0 @@
-2026-12-02 00:51:54.573 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 436712, 'name': 'Sophia', 'status': 'available', 'photoUrls': ['https://dummyimage.com/871x53'], 'category': {'id': 3, 'name': 'fuga'}, 'tags': [{'id': 18, 'name': 'suscipit'}]}
-2026-12-02 00:51:54.582 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (8.2ms)
-2026-12-02 00:51:54.582 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 260224, 'petId': 436712, 'quantity': 1, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
-2026-12-02 00:51:54.591 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (7.9ms)
-2026-12-02 00:51:54.591 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/260224 | payload: None
-2026-12-02 00:51:54.599 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/260224 → 200 (7.8ms)
-2026-12-02 00:51:54.599 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/436712 | payload: None
-2026-12-02 00:51:54.608 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/436712 → 200 (8.1ms)
