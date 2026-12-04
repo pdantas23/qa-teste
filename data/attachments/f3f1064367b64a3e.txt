@@ -1,0 +1,6 @@
+2026-12-04 06:40:51.509 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user/createWithList | payload: [{'id': 710196, 'username': 'nogueiratheodoro583', 'firstName': 'João Guilherme', 'lastName': 'Aparecida', 'email': 'mrios@example.com', 'password': '!3jVAsA%L1!E', 'phone': '+55 75 9651-9542', 'userStatus': 1}, {'id': 940204, 'username': 'giovannapinto832', 'firstName': 'Emanuel', 'lastName': 'Costa', 'email': 'lda-luz@example.net', 'password': '7rvR6arC#8&J', 'phone': '+55 88 0973-2044', 'userStatus': 1}]
+2026-12-04 06:40:51.518 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user/createWithList → 200 (8.4ms)
+2026-12-04 06:40:51.518 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/nogueiratheodoro583 | payload: None
+2026-12-04 06:40:51.528 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/nogueiratheodoro583 → 200 (9.2ms)
+2026-12-04 06:40:51.528 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/giovannapinto832 | payload: None
+2026-12-04 06:40:51.537 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/giovannapinto832 → 200 (8.4ms)

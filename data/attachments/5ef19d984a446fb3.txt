@@ -1,8 +1,0 @@
-2026-12-03 06:00:13.945 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 879633, 'name': 'Theodoro', 'status': 'available', 'photoUrls': ['https://picsum.photos/224/74'], 'category': {'id': 9, 'name': 'officiis'}, 'tags': [{'id': 44, 'name': 'doloremque'}]}
-2026-12-03 06:00:14.012 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (65.9ms)
-2026-12-03 06:00:14.012 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 445135, 'petId': 879633, 'quantity': 1, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
-2026-12-03 06:00:14.079 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (66.1ms)
-2026-12-03 06:00:14.079 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/445135 | payload: None
-2026-12-03 06:00:14.146 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/445135 → 200 (66.1ms)
-2026-12-03 06:00:14.146 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/879633 | payload: None
-2026-12-03 06:00:14.212 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/879633 → 200 (65.7ms)
