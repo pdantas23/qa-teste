@@ -1,2 +1,0 @@
-2026-12-04 06:40:51.260 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 729034, 'name': 'Luiz Otávio', 'status': 'available', 'photoUrls': ['https://placekittens.com/335/934'], 'category': {'id': 6, 'name': 'amet'}, 'tags': [{'id': 2, 'name': 'provident'}]}
-2026-12-04 06:40:51.380 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (118.4ms)

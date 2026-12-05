@@ -1,6 +1,0 @@
-2026-12-04 06:40:51.260 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 800770, 'name': 'Maria Vitória', 'status': 'available', 'photoUrls': ['https://picsum.photos/625/356'], 'category': {'id': 1, 'name': 'harum'}, 'tags': [{'id': 87, 'name': 'illo'}]}
-2026-12-04 06:40:51.377 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (115.8ms)
-2026-12-04 06:40:51.378 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/800770 | payload: None
-2026-12-04 06:40:51.388 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/800770 → 200 (9.1ms)
-2026-12-04 06:40:51.390 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/800770 | payload: None
-2026-12-04 06:40:51.399 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/800770 → 200 (8.4ms)

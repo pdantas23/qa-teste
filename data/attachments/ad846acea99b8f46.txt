@@ -1,6 +1,0 @@
-2026-12-04 06:40:51.255 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 320525, 'name': 'Luiz Fernando', 'status': 'available', 'photoUrls': ['https://dummyimage.com/336x607'], 'category': {'id': 7, 'name': 'autem'}, 'tags': [{'id': 5, 'name': 'distinctio'}]}
-2026-12-04 06:40:51.382 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (124.9ms)
-2026-12-04 06:40:51.383 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 320525, 'name': 'Bella', 'status': 'sold', 'photoUrls': ['https://picsum.photos/576/37']}
-2026-12-04 06:40:51.392 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (9.0ms)
-2026-12-04 06:40:51.393 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/320525 | payload: None
-2026-12-04 06:40:51.403 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/320525 → 200 (9.1ms)

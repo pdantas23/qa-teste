@@ -1,0 +1,6 @@
+2026-12-05 14:59:59.977 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 840252, 'username': 'pietromendes250', 'firstName': 'Pietro', 'lastName': 'Aragão', 'email': 'maria-julia86@example.net', 'password': '_O2EqkouC%Io', 'phone': '31 2335-3188', 'userStatus': 1}
+2026-12-05 14:59:59.980 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (2.6ms)
+2026-12-05 14:59:59.981 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/user/login | payload: None
+2026-12-05 14:59:59.985 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/user/login?username=pietromendes250&password=_O2EqkouC%25Io → 200 (4.0ms)
+2026-12-05 14:59:59.986 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/pietromendes250 | payload: None
+2026-12-05 14:59:59.990 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/pietromendes250 → 200 (3.4ms)

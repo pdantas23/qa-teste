@@ -1,4 +1,0 @@
-2026-12-04 06:40:51.386 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 190504, 'name': 'Sara', 'status': 'available', 'photoUrls': ['https://picsum.photos/947/941'], 'category': {'id': 4, 'name': 'tenetur'}, 'tags': [{'id': 93, 'name': 'enim'}]}
-2026-12-04 06:40:51.396 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (8.9ms)
-2026-12-04 06:40:51.396 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/190504 | payload: None
-2026-12-04 06:40:51.405 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/190504 → 200 (8.5ms)

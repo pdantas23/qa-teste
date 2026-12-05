@@ -1,0 +1,4 @@
+2026-12-05 14:59:59.814 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 544265, 'name': 'Yago', 'status': 'available', 'photoUrls': ['https://picsum.photos/451/594'], 'category': {'id': 10, 'name': 'consectetur'}, 'tags': [{'id': 84, 'name': 'impedit'}]}
+2026-12-05 14:59:59.817 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (2.6ms)
+2026-12-05 14:59:59.817 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/544265 | payload: None
+2026-12-05 14:59:59.820 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/544265 → 200 (2.3ms)

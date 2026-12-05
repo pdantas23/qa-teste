@@ -1,0 +1,2 @@
+2026-12-05 14:59:59.779 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 324733, 'name': 'Ana Laura', 'status': 'available', 'photoUrls': ['https://placekittens.com/340/954'], 'category': {'id': 10, 'name': 'maiores'}, 'tags': [{'id': 20, 'name': 'architecto'}]}
+2026-12-05 14:59:59.798 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (18.0ms)
