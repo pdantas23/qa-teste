@@ -1,0 +1,7 @@
+2026-12-06 14:59:42.168 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 294591, 'username': 'monteirogabriel846', 'firstName': 'Amanda', 'lastName': 'Martins', 'email': 'lsiqueira@example.org', 'password': 'KU19IrIwS&vu', 'phone': '53 3380-6160', 'userStatus': 1}
+2026-12-06 14:59:42.235 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (65.9ms)
+2026-12-06 14:59:42.235 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/monteirogabriel846 | payload: None
+2026-12-06 14:59:42.302 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/monteirogabriel846 → 200 (65.7ms)
+2026-12-06 14:59:42.303 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/user/monteirogabriel846 | payload: None
+2026-12-06 14:59:42.370 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/user/monteirogabriel846 → 404 (66.2ms)
+2026-12-06 14:59:42.371 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"User not found"}
