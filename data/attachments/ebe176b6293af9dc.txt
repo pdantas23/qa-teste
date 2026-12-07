@@ -1,0 +1,6 @@
+2026-12-07 18:05:13.306 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 248980, 'name': 'Kevin', 'status': 'available', 'photoUrls': ['https://placekittens.com/675/50'], 'category': {'id': 1, 'name': 'provident'}, 'tags': [{'id': 54, 'name': 'molestiae'}]}
+2026-12-07 18:05:13.616 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (307.9ms)
+2026-12-07 18:05:13.617 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/248980 | payload: None
+2026-12-07 18:05:13.685 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/248980 → 200 (65.9ms)
+2026-12-07 18:05:13.689 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/248980 | payload: None
+2026-12-07 18:05:13.756 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/248980 → 200 (65.8ms)

@@ -1,0 +1,4 @@
+2026-12-07 18:05:14.594 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 717946, 'username': 'vnogueira641', 'firstName': 'Luiz Fernando', 'lastName': 'Duarte', 'email': 'davi-lucaspinto@example.com', 'password': ')9@S^niA6^!_', 'phone': '21 4909-3902', 'userStatus': 1}
+2026-12-07 18:05:14.661 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (65.5ms)
+2026-12-07 18:05:14.661 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/vnogueira641 | payload: None
+2026-12-07 18:05:14.727 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/vnogueira641 → 200 (65.8ms)

@@ -1,4 +1,0 @@
-2026-12-06 14:59:41.413 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 46100, 'name': 'Rodrigo', 'status': 'available', 'photoUrls': ['https://picsum.photos/399/304'], 'category': {'id': 7, 'name': 'ullam'}, 'tags': [{'id': 91, 'name': 'non'}]}
-2026-12-06 14:59:41.479 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (65.8ms)
-2026-12-06 14:59:41.480 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/46100 | payload: None
-2026-12-06 14:59:41.546 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/46100 → 200 (65.8ms)
