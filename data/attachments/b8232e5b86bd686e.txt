@@ -1,0 +1,8 @@
+2026-12-08 17:30:54.917 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 966096, 'name': 'José Pedro', 'status': 'available', 'photoUrls': ['https://dummyimage.com/916x93'], 'category': {'id': 1, 'name': 'aliquid'}, 'tags': [{'id': 31, 'name': 'mollitia'}]}
+2026-12-08 17:30:54.981 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (62.9ms)
+2026-12-08 17:30:54.981 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 850927, 'petId': 966096, 'quantity': 1, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-08 17:30:55.045 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (62.9ms)
+2026-12-08 17:30:55.045 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/850927 | payload: None
+2026-12-08 17:30:55.109 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/850927 → 200 (62.9ms)
+2026-12-08 17:30:55.109 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/966096 | payload: None
+2026-12-08 17:30:55.173 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/966096 → 200 (62.9ms)

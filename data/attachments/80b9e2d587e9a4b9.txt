@@ -1,0 +1,4 @@
+2026-12-08 17:30:54.654 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 340465, 'name': 'Vitória', 'status': 'available', 'photoUrls': ['https://picsum.photos/624/135'], 'category': {'id': 4, 'name': 'dignissimos'}, 'tags': [{'id': 40, 'name': 'aperiam'}]}
+2026-12-08 17:30:54.720 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.9ms)
+2026-12-08 17:30:54.720 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/340465 | payload: None
+2026-12-08 17:30:54.787 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/340465 → 200 (65.8ms)

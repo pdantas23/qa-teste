@@ -1,6 +1,0 @@
-2026-12-07 18:05:14.387 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 880849, 'username': 'caldeirarebeca268', 'firstName': 'Luiz Miguel', 'lastName': 'Mendes', 'email': 'dcasa-grande@example.org', 'password': 't%o+@0GjJyOp', 'phone': '+55 92 1449-9055', 'userStatus': 1}
-2026-12-07 18:05:14.454 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (65.8ms)
-2026-12-07 18:05:14.455 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/user/caldeirarebeca268 | payload: {'id': 880849, 'username': 'caldeirarebeca268', 'firstName': 'NomeAtualizado', 'lastName': 'Mendes', 'email': 'dcasa-grande@example.org', 'password': 't%o+@0GjJyOp', 'phone': '+55 92 1449-9055', 'userStatus': 1}
-2026-12-07 18:05:14.521 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/user/caldeirarebeca268 → 200 (65.9ms)
-2026-12-07 18:05:14.522 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/caldeirarebeca268 | payload: None
-2026-12-07 18:05:14.589 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/caldeirarebeca268 → 200 (66.1ms)

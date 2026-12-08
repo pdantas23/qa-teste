@@ -1,4 +1,0 @@
-2026-12-07 18:05:13.633 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 109124, 'name': 'Ana Laura', 'status': 'available', 'photoUrls': ['https://dummyimage.com/415x414'], 'category': {'id': 8, 'name': 'inventore'}, 'tags': [{'id': 20, 'name': 'rerum'}]}
-2026-12-07 18:05:13.703 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (68.9ms)
-2026-12-07 18:05:13.703 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/109124 | payload: None
-2026-12-07 18:05:13.773 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/109124 → 200 (69.0ms)
