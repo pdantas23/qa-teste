@@ -1,2 +1,0 @@
-2026-12-08 17:30:54.343 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 855374, 'name': 'Noah', 'status': 'available', 'photoUrls': ['https://placekittens.com/323/565'], 'category': {'id': 8, 'name': 'voluptatum'}, 'tags': [{'id': 82, 'name': 'voluptatem'}]}
-2026-12-08 17:30:54.649 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (304.0ms)

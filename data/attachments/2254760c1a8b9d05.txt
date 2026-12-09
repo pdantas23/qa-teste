@@ -1,7 +1,0 @@
-2026-12-08 17:30:54.791 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 56045, 'name': 'Ana Laura', 'status': 'available', 'photoUrls': ['https://picsum.photos/759/111'], 'category': {'id': 8, 'name': 'quasi'}, 'tags': [{'id': 44, 'name': 'numquam'}]}
-2026-12-08 17:30:54.856 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.9ms)
-2026-12-08 17:30:54.857 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/56045 | payload: None
-2026-12-08 17:30:54.922 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/56045 → 200 (64.5ms)
-2026-12-08 17:30:54.922 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/56045 | payload: None
-2026-12-08 17:30:54.988 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/56045 → 404 (64.9ms)
-2026-12-08 17:30:54.988 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

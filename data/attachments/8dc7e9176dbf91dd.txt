@@ -1,0 +1,6 @@
+2026-12-09 19:48:19.255 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 449646, 'name': 'Julia', 'status': 'available', 'photoUrls': ['https://picsum.photos/487/221'], 'category': {'id': 9, 'name': 'perferendis'}, 'tags': [{'id': 7, 'name': 'reiciendis'}]}
+2026-12-09 19:48:19.379 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (121.6ms)
+2026-12-09 19:48:19.380 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/449646 | payload: None
+2026-12-09 19:48:19.389 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/449646 → 200 (8.0ms)
+2026-12-09 19:48:19.392 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/449646 | payload: None
+2026-12-09 19:48:19.401 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/449646 → 200 (7.8ms)

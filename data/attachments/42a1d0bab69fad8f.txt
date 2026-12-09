@@ -1,4 +1,0 @@
-2026-12-08 17:30:54.778 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 511698, 'name': 'Lorena', 'status': 'available', 'photoUrls': ['https://picsum.photos/456/767'], 'category': {'id': 10, 'name': 'distinctio'}, 'tags': [{'id': 55, 'name': 'nisi'}]}
-2026-12-08 17:30:54.842 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (63.4ms)
-2026-12-08 17:30:54.842 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/511698 | payload: None
-2026-12-08 17:30:54.906 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/511698 → 200 (63.4ms)
