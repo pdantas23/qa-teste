@@ -1,0 +1,2 @@
+2026-12-10 21:45:08.966 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 980791, 'name': 'Enzo Gabriel', 'status': 'available', 'photoUrls': ['https://picsum.photos/27/869'], 'category': {'id': 4, 'name': 'incidunt'}, 'tags': [{'id': 94, 'name': 'incidunt'}]}
+2026-12-10 21:45:09.325 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (357.1ms)

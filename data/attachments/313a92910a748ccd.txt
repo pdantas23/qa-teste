@@ -1,4 +1,0 @@
-2026-12-09 19:48:19.387 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 669970, 'name': 'Giovanna', 'status': 'available', 'photoUrls': ['https://picsum.photos/357/764'], 'category': {'id': 5, 'name': 'iste'}, 'tags': [{'id': 69, 'name': 'corporis'}]}
-2026-12-09 19:48:19.395 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (7.5ms)
-2026-12-09 19:48:19.395 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/669970 | payload: None
-2026-12-09 19:48:19.404 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/669970 → 200 (8.2ms)
