@@ -1,6 +1,0 @@
-2026-12-10 21:45:10.083 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 692716, 'username': 'davi-miguel87809', 'firstName': 'Arthur Miguel', 'lastName': 'Castro', 'email': 'britoluana@example.net', 'password': '&04D$5S^+_Ow', 'phone': '+55 35 2538-2858', 'userStatus': 1}
-2026-12-10 21:45:10.148 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (64.5ms)
-2026-12-10 21:45:10.149 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/user/davi-miguel87809 | payload: {'id': 692716, 'username': 'davi-miguel87809', 'firstName': 'NomeAtualizado', 'lastName': 'Castro', 'email': 'britoluana@example.net', 'password': '&04D$5S^+_Ow', 'phone': '+55 35 2538-2858', 'userStatus': 1}
-2026-12-10 21:45:10.214 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/user/davi-miguel87809 → 200 (64.3ms)
-2026-12-10 21:45:10.215 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/davi-miguel87809 | payload: None
-2026-12-10 21:45:10.281 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/davi-miguel87809 → 200 (64.6ms)

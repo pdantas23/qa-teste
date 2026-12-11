@@ -1,0 +1,6 @@
+2026-12-11 22:43:50.968 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 773996, 'name': 'Evelyn', 'status': 'available', 'photoUrls': ['https://placekittens.com/129/215'], 'category': {'id': 7, 'name': 'rem'}, 'tags': [{'id': 69, 'name': 'nobis'}]}
+2026-12-11 22:43:51.264 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (294.1ms)
+2026-12-11 22:43:51.266 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/773996 | payload: None
+2026-12-11 22:43:51.338 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/773996 → 200 (71.0ms)
+2026-12-11 22:43:51.341 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/773996 | payload: None
+2026-12-11 22:43:51.413 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/773996 → 200 (70.4ms)

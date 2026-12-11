@@ -1,4 +1,0 @@
-2026-12-10 21:45:09.332 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 93669, 'name': 'Eloah', 'status': 'available', 'photoUrls': ['https://picsum.photos/18/490'], 'category': {'id': 10, 'name': 'possimus'}, 'tags': [{'id': 34, 'name': 'eum'}]}
-2026-12-10 21:45:09.398 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.9ms)
-2026-12-10 21:45:09.398 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/93669 | payload: None
-2026-12-10 21:45:09.464 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/93669 → 200 (64.6ms)
