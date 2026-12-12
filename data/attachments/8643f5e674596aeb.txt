@@ -1,4 +1,0 @@
-2026-12-11 22:43:51.404 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 916913, 'name': 'Nicolas', 'status': 'available', 'photoUrls': ['https://picsum.photos/272/536'], 'category': {'id': 5, 'name': 'ducimus'}, 'tags': [{'id': 30, 'name': 'delectus'}]}
-2026-12-11 22:43:51.473 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (68.3ms)
-2026-12-11 22:43:51.474 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/916913 | payload: None
-2026-12-11 22:43:51.543 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/916913 → 200 (68.5ms)

@@ -1,0 +1,4 @@
+2026-12-12 21:23:52.986 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 477283, 'name': 'Ísis', 'status': 'available', 'photoUrls': ['https://picsum.photos/4/377'], 'category': {'id': 8, 'name': 'odio'}, 'tags': [{'id': 79, 'name': 'libero'}]}
+2026-12-12 21:23:53.014 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (27.2ms)
+2026-12-12 21:23:53.015 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/477283 | payload: None
+2026-12-12 21:23:53.043 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/477283 → 200 (27.2ms)

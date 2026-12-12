@@ -1,0 +1,8 @@
+2026-12-12 21:23:53.087 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 383880, 'name': 'Lívia', 'status': 'available', 'photoUrls': ['https://picsum.photos/787/876'], 'category': {'id': 6, 'name': 'repellat'}, 'tags': [{'id': 48, 'name': 'cupiditate'}]}
+2026-12-12 21:23:53.115 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (27.3ms)
+2026-12-12 21:23:53.115 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 430176, 'petId': 383880, 'quantity': 2, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-12 21:23:53.143 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (27.3ms)
+2026-12-12 21:23:53.144 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/430176 | payload: None
+2026-12-12 21:23:53.171 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/430176 → 200 (27.1ms)
+2026-12-12 21:23:53.172 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/383880 | payload: None
+2026-12-12 21:23:53.199 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/383880 → 200 (27.0ms)

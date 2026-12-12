@@ -1,0 +1,6 @@
+2026-12-12 21:23:52.728 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 191574, 'name': 'Marcos Vinicius', 'status': 'available', 'photoUrls': ['https://dummyimage.com/278x958'], 'category': {'id': 3, 'name': 'officiis'}, 'tags': [{'id': 38, 'name': 'totam'}]}
+2026-12-12 21:23:52.968 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (238.5ms)
+2026-12-12 21:23:52.969 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/191574 | payload: None
+2026-12-12 21:23:53.009 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/191574 → 200 (39.4ms)
+2026-12-12 21:23:53.011 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/191574 | payload: None
+2026-12-12 21:23:53.051 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/191574 → 200 (39.1ms)

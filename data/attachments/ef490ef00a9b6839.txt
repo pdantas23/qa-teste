@@ -1,0 +1,4 @@
+2026-12-12 21:23:52.977 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 923019, 'name': 'Igor', 'status': 'available', 'photoUrls': ['https://placekittens.com/592/610'], 'category': {'id': 4, 'name': 'officia'}, 'tags': [{'id': 94, 'name': 'magnam'}]}
+2026-12-12 21:23:53.018 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (39.9ms)
+2026-12-12 21:23:53.018 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/923019 | payload: None
+2026-12-12 21:23:53.059 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/923019 → 200 (39.7ms)
