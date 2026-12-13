@@ -1,0 +1,4 @@
+2026-12-13 20:43:34.248 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 201322, 'name': 'Fernando', 'status': 'available', 'photoUrls': ['https://picsum.photos/421/579'], 'category': {'id': 10, 'name': 'tempore'}, 'tags': [{'id': 32, 'name': 'delectus'}]}
+2026-12-13 20:43:34.312 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (63.8ms)
+2026-12-13 20:43:34.313 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/201322 | payload: None
+2026-12-13 20:43:34.377 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/201322 → 200 (63.7ms)

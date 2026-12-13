@@ -1,0 +1,4 @@
+2026-12-13 20:43:34.712 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 180999, 'username': 'cda-conceicao870', 'firstName': 'Mariana', 'lastName': 'Rocha', 'email': 'laraviana@example.net', 'password': '7a1!g65)5kbG', 'phone': '+55 86 4034-7469', 'userStatus': 1}
+2026-12-13 20:43:34.777 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (63.8ms)
+2026-12-13 20:43:34.777 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/cda-conceicao870 | payload: None
+2026-12-13 20:43:34.842 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/cda-conceicao870 → 200 (63.7ms)

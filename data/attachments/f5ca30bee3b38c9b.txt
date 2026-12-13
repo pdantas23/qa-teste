@@ -1,2 +1,0 @@
-2026-12-12 21:23:52.730 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 377060, 'name': 'Theo', 'status': 'available', 'photoUrls': ['https://placekittens.com/1022/443'], 'category': {'id': 5, 'name': 'architecto'}, 'tags': [{'id': 27, 'name': 'omnis'}]}
-2026-12-12 21:23:52.971 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (239.3ms)

@@ -1,0 +1,6 @@
+2026-12-13 20:43:33.757 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 286272, 'name': 'Maria Laura', 'status': 'available', 'photoUrls': ['https://dummyimage.com/317x972'], 'category': {'id': 2, 'name': 'repellendus'}, 'tags': [{'id': 63, 'name': 'velit'}]}
+2026-12-13 20:43:34.111 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (351.9ms)
+2026-12-13 20:43:34.112 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 286272, 'name': 'Cauê', 'status': 'sold', 'photoUrls': ['https://dummyimage.com/536x716']}
+2026-12-13 20:43:34.177 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (64.5ms)
+2026-12-13 20:43:34.178 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/286272 | payload: None
+2026-12-13 20:43:34.243 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/286272 → 200 (64.2ms)
