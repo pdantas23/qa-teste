@@ -1,0 +1,8 @@
+2026-12-15 00:06:52.914 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 280656, 'name': 'Stephany', 'status': 'available', 'photoUrls': ['https://placekittens.com/33/746'], 'category': {'id': 1, 'name': 'dicta'}, 'tags': [{'id': 93, 'name': 'natus'}]}
+2026-12-15 00:06:52.919 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (4.2ms)
+2026-12-15 00:06:52.919 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 470405, 'petId': 280656, 'quantity': 3, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-15 00:06:52.929 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (9.0ms)
+2026-12-15 00:06:52.929 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/470405 | payload: None
+2026-12-15 00:06:52.934 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/470405 → 200 (3.8ms)
+2026-12-15 00:06:52.934 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/280656 | payload: None
+2026-12-15 00:06:52.938 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/280656 → 200 (3.7ms)

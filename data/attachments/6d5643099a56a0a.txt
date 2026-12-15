@@ -1,2 +1,0 @@
-2026-12-13 20:43:33.758 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 749042, 'name': 'Raquel', 'status': 'available', 'photoUrls': ['https://picsum.photos/597/847'], 'category': {'id': 10, 'name': 'ipsam'}, 'tags': [{'id': 38, 'name': 'quae'}]}
-2026-12-13 20:43:34.123 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (362.5ms)

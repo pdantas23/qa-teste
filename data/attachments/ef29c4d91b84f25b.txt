@@ -1,0 +1,4 @@
+2026-12-15 00:06:52.869 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 940835, 'name': 'Mariana', 'status': 'available', 'photoUrls': ['https://picsum.photos/787/537'], 'category': {'id': 8, 'name': 'animi'}, 'tags': [{'id': 41, 'name': 'vero'}]}
+2026-12-15 00:06:52.874 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (4.6ms)
+2026-12-15 00:06:52.875 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/940835 | payload: None
+2026-12-15 00:06:52.881 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/940835 → 200 (5.1ms)

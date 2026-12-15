@@ -1,0 +1,6 @@
+2026-12-15 00:06:52.638 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 983609, 'name': 'Diego', 'status': 'available', 'photoUrls': ['https://dummyimage.com/604x307'], 'category': {'id': 9, 'name': 'harum'}, 'tags': [{'id': 96, 'name': 'repellat'}]}
+2026-12-15 00:06:52.848 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (207.5ms)
+2026-12-15 00:06:52.849 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/983609 | payload: None
+2026-12-15 00:06:52.854 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/983609 → 200 (4.2ms)
+2026-12-15 00:06:52.857 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/983609 | payload: None
+2026-12-15 00:06:52.861 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/983609 → 200 (3.5ms)
