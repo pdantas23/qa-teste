@@ -1,0 +1,4 @@
+2026-12-16 01:48:12.419 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 602303, 'name': 'Ana Lívia', 'status': 'available', 'photoUrls': ['https://picsum.photos/37/49'], 'category': {'id': 8, 'name': 'esse'}, 'tags': [{'id': 46, 'name': 'fuga'}]}
+2026-12-16 01:48:12.484 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.1ms)
+2026-12-16 01:48:12.484 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/602303 | payload: None
+2026-12-16 01:48:12.548 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/602303 → 200 (63.4ms)

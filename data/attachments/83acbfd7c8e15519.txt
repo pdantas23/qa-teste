@@ -1,2 +1,0 @@
-2026-12-15 00:06:52.640 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 788632, 'name': 'Eduardo', 'status': 'available', 'photoUrls': ['https://dummyimage.com/444x158'], 'category': {'id': 9, 'name': 'quam'}, 'tags': [{'id': 58, 'name': 'eius'}]}
-2026-12-15 00:06:52.850 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (208.6ms)
