@@ -1,6 +1,0 @@
-2026-12-16 01:48:13.142 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 60039, 'username': 'ayllavargas497', 'firstName': 'Henrique', 'lastName': 'da Conceição', 'email': 'wlima@example.net', 'password': '+6IfEUeeilzP', 'phone': '+55 98 1359-6068', 'userStatus': 1}
-2026-12-16 01:48:13.205 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (62.8ms)
-2026-12-16 01:48:13.206 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/user/ayllavargas497 | payload: {'id': 60039, 'username': 'ayllavargas497', 'firstName': 'NomeAtualizado', 'lastName': 'da Conceição', 'email': 'wlima@example.net', 'password': '+6IfEUeeilzP', 'phone': '+55 98 1359-6068', 'userStatus': 1}
-2026-12-16 01:48:13.270 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/user/ayllavargas497 → 200 (63.6ms)
-2026-12-16 01:48:13.271 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/ayllavargas497 | payload: None
-2026-12-16 01:48:13.335 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/ayllavargas497 → 200 (63.1ms)

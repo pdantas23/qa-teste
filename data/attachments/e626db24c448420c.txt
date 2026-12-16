@@ -1,0 +1,4 @@
+2026-12-16 16:34:14.295 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 507516, 'name': 'Fernanda', 'status': 'available', 'photoUrls': ['https://placekittens.com/861/642'], 'category': {'id': 8, 'name': 'repellat'}, 'tags': [{'id': 55, 'name': 'necessitatibus'}]}
+2026-12-16 16:34:14.334 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (38.4ms)
+2026-12-16 16:34:14.334 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/507516 | payload: None
+2026-12-16 16:34:14.373 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/507516 → 200 (38.0ms)

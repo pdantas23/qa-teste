@@ -1,0 +1,7 @@
+2026-12-16 16:34:14.292 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 199063, 'name': 'Lívia', 'status': 'available', 'photoUrls': ['https://dummyimage.com/864x630'], 'category': {'id': 6, 'name': 'consequuntur'}, 'tags': [{'id': 32, 'name': 'ipsa'}]}
+2026-12-16 16:34:14.338 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (45.2ms)
+2026-12-16 16:34:14.338 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/199063 | payload: None
+2026-12-16 16:34:14.376 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/199063 → 200 (37.1ms)
+2026-12-16 16:34:14.376 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/199063 | payload: None
+2026-12-16 16:34:14.414 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/199063 → 404 (37.1ms)
+2026-12-16 16:34:14.414 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}
