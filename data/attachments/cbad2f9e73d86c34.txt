@@ -1,0 +1,11 @@
+2026-12-17 12:12:22.280 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 924468, 'name': 'Lorena', 'status': 'available', 'photoUrls': ['https://placekittens.com/385/339'], 'category': {'id': 4, 'name': 'possimus'}, 'tags': [{'id': 26, 'name': 'laudantium'}]}
+2026-12-17 12:12:22.321 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (39.7ms)
+2026-12-17 12:12:22.321 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 665053, 'petId': 924468, 'quantity': 4, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-17 12:12:22.360 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (37.7ms)
+2026-12-17 12:12:22.360 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/665053 | payload: None
+2026-12-17 12:12:22.399 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/665053 → 200 (37.7ms)
+2026-12-17 12:12:22.399 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/924468 | payload: None
+2026-12-17 12:12:22.437 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/924468 → 200 (37.5ms)
+2026-12-17 12:12:22.437 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/store/order/665053 | payload: None
+2026-12-17 12:12:22.476 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/store/order/665053 → 404 (37.6ms)
+2026-12-17 12:12:22.476 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Order not found"}

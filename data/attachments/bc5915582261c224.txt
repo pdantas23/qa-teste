@@ -1,4 +1,0 @@
-2026-12-16 16:34:14.214 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 358844, 'name': 'Luiza', 'status': 'available', 'photoUrls': ['https://placekittens.com/506/879'], 'category': {'id': 4, 'name': 'quas'}, 'tags': [{'id': 73, 'name': 'iure'}]}
-2026-12-16 16:34:14.252 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (37.2ms)
-2026-12-16 16:34:14.252 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/358844 | payload: None
-2026-12-16 16:34:14.289 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/358844 → 200 (36.9ms)

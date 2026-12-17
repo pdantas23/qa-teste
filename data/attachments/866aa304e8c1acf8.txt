@@ -1,6 +1,0 @@
-2026-12-16 16:34:13.935 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 724490, 'name': 'Gustavo Henrique', 'status': 'available', 'photoUrls': ['https://picsum.photos/449/681'], 'category': {'id': 4, 'name': 'occaecati'}, 'tags': [{'id': 26, 'name': 'nostrum'}]}
-2026-12-16 16:34:14.213 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (277.1ms)
-2026-12-16 16:34:14.214 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 724490, 'name': 'Maria Isis', 'status': 'sold', 'photoUrls': ['https://placekittens.com/478/647']}
-2026-12-16 16:34:14.253 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (38.1ms)
-2026-12-16 16:34:14.253 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/724490 | payload: None
-2026-12-16 16:34:14.292 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/724490 → 200 (38.0ms)

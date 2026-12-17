@@ -1,8 +1,0 @@
-2026-12-16 16:34:14.380 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 478747, 'name': 'Maitê', 'status': 'available', 'photoUrls': ['https://dummyimage.com/548x310'], 'category': {'id': 1, 'name': 'perferendis'}, 'tags': [{'id': 19, 'name': 'eligendi'}]}
-2026-12-16 16:34:14.418 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (37.7ms)
-2026-12-16 16:34:14.419 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 209066, 'petId': 478747, 'quantity': 5, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
-2026-12-16 16:34:14.457 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (38.0ms)
-2026-12-16 16:34:14.457 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/209066 | payload: None
-2026-12-16 16:34:14.495 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/209066 → 200 (37.2ms)
-2026-12-16 16:34:14.495 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/478747 | payload: None
-2026-12-16 16:34:14.534 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/478747 → 200 (38.1ms)
