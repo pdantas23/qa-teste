@@ -1,0 +1,4 @@
+2026-12-18 11:51:37.092 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 680172, 'name': 'Brenda', 'status': 'available', 'photoUrls': ['https://dummyimage.com/79x292'], 'category': {'id': 4, 'name': 'illum'}, 'tags': [{'id': 76, 'name': 'eligendi'}]}
+2026-12-18 11:51:37.155 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (62.3ms)
+2026-12-18 11:51:37.155 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/680172 | payload: None
+2026-12-18 11:51:37.223 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/680172 → 200 (67.1ms)

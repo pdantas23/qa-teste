@@ -1,7 +1,0 @@
-2026-12-17 12:12:22.571 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 184244, 'username': 'mateus33482', 'firstName': 'Clarice', 'lastName': 'Albuquerque', 'email': 'da-matagael@example.net', 'password': '#+N5Vst*Dgdm', 'phone': '31 2939-2868', 'userStatus': 1}
-2026-12-17 12:12:22.612 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (40.0ms)
-2026-12-17 12:12:22.612 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/mateus33482 | payload: None
-2026-12-17 12:12:22.654 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/mateus33482 → 200 (40.7ms)
-2026-12-17 12:12:22.654 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/user/mateus33482 | payload: None
-2026-12-17 12:12:22.695 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/user/mateus33482 → 404 (40.2ms)
-2026-12-17 12:12:22.695 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"User not found"}

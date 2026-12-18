@@ -1,6 +1,0 @@
-2026-12-17 12:12:21.751 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 373411, 'name': 'Gael Henrique', 'status': 'available', 'photoUrls': ['https://picsum.photos/571/164'], 'category': {'id': 10, 'name': 'debitis'}, 'tags': [{'id': 36, 'name': 'officia'}]}
-2026-12-17 12:12:22.036 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (283.2ms)
-2026-12-17 12:12:22.037 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 373411, 'name': 'Ravi Lucca', 'status': 'sold', 'photoUrls': ['https://dummyimage.com/752x77']}
-2026-12-17 12:12:22.079 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (40.3ms)
-2026-12-17 12:12:22.080 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/373411 | payload: None
-2026-12-17 12:12:22.122 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/373411 → 200 (40.5ms)

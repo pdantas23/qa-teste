@@ -1,0 +1,4 @@
+2026-12-18 11:51:37.229 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 694283, 'name': 'Gabriel', 'status': 'available', 'photoUrls': ['https://dummyimage.com/859x354'], 'category': {'id': 3, 'name': 'libero'}, 'tags': [{'id': 57, 'name': 'adipisci'}]}
+2026-12-18 11:51:37.294 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.6ms)
+2026-12-18 11:51:37.294 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/694283 | payload: None
+2026-12-18 11:51:37.359 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/694283 → 200 (64.1ms)
