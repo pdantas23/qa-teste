@@ -1,8 +1,0 @@
-2026-12-18 11:51:37.641 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 383354, 'name': 'Maria Júlia', 'status': 'available', 'photoUrls': ['https://placekittens.com/306/524'], 'category': {'id': 10, 'name': 'nulla'}, 'tags': [{'id': 55, 'name': 'id'}]}
-2026-12-18 11:51:37.702 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (60.6ms)
-2026-12-18 11:51:37.702 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 181972, 'petId': 383354, 'quantity': 3, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
-2026-12-18 11:51:37.764 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (60.7ms)
-2026-12-18 11:51:37.764 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/181972 | payload: None
-2026-12-18 11:51:37.824 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/181972 → 200 (60.0ms)
-2026-12-18 11:51:37.824 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/383354 | payload: None
-2026-12-18 11:51:37.885 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/383354 → 200 (59.8ms)

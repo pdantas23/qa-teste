@@ -1,0 +1,2 @@
+2026-12-19 11:20:03.826 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 172346, 'name': 'Maria Eduarda', 'status': 'available', 'photoUrls': ['https://placekittens.com/536/675'], 'category': {'id': 4, 'name': 'tenetur'}, 'tags': [{'id': 58, 'name': 'error'}]}
+2026-12-19 11:20:03.964 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (135.8ms)

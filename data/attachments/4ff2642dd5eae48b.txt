@@ -1,4 +1,0 @@
-2026-12-18 11:51:37.872 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user | payload: {'id': 170579, 'username': 'danilolima332', 'firstName': 'Alice', 'lastName': 'Abreu', 'email': 'dantecostela@example.net', 'password': 'tCs4W9uox)kn', 'phone': '16 0263-3483', 'userStatus': 1}
-2026-12-18 11:51:37.935 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user → 200 (63.3ms)
-2026-12-18 11:51:37.936 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/danilolima332 | payload: None
-2026-12-18 11:51:37.998 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/danilolima332 → 200 (62.1ms)

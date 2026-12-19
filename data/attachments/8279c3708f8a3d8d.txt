@@ -1,0 +1,8 @@
+2026-12-19 11:20:04.066 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 780300, 'name': 'Eduarda', 'status': 'available', 'photoUrls': ['https://dummyimage.com/896x18'], 'category': {'id': 3, 'name': 'temporibus'}, 'tags': [{'id': 56, 'name': 'fuga'}]}
+2026-12-19 11:20:04.072 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (5.1ms)
+2026-12-19 11:20:04.072 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 207238, 'petId': 780300, 'quantity': 3, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-19 11:20:04.078 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (5.2ms)
+2026-12-19 11:20:04.078 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/207238 | payload: None
+2026-12-19 11:20:04.084 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/207238 → 200 (5.1ms)
+2026-12-19 11:20:04.084 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/780300 | payload: None
+2026-12-19 11:20:04.090 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/780300 → 200 (5.0ms)
