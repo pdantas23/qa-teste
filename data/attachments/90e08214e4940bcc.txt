@@ -1,4 +1,0 @@
-2026-12-19 11:20:03.973 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 550951, 'name': 'André', 'status': 'available', 'photoUrls': ['https://placekittens.com/714/1007'], 'category': {'id': 2, 'name': 'totam'}, 'tags': [{'id': 14, 'name': 'eveniet'}]}
-2026-12-19 11:20:03.980 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (5.7ms)
-2026-12-19 11:20:03.980 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/550951 | payload: None
-2026-12-19 11:20:03.987 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/550951 → 200 (5.4ms)

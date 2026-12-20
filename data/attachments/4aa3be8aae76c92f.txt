@@ -1,0 +1,11 @@
+2026-12-20 11:28:19.229 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 999624, 'name': 'Mirella', 'status': 'available', 'photoUrls': ['https://dummyimage.com/485x566'], 'category': {'id': 8, 'name': 'aliquam'}, 'tags': [{'id': 6, 'name': 'repellat'}]}
+2026-12-20 11:28:19.297 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (67.4ms)
+2026-12-20 11:28:19.298 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 479897, 'petId': 999624, 'quantity': 2, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-20 11:28:19.366 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (67.5ms)
+2026-12-20 11:28:19.366 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/479897 | payload: None
+2026-12-20 11:28:19.434 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/479897 → 200 (67.1ms)
+2026-12-20 11:28:19.434 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/999624 | payload: None
+2026-12-20 11:28:19.502 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/999624 → 200 (67.1ms)
+2026-12-20 11:28:19.502 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/store/order/479897 | payload: None
+2026-12-20 11:28:19.570 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/store/order/479897 → 404 (66.8ms)
+2026-12-20 11:28:19.570 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Order not found"}

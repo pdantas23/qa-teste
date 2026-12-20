@@ -1,0 +1,4 @@
+2026-12-20 11:28:18.741 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 964323, 'name': 'Thomas', 'status': 'available', 'photoUrls': ['https://picsum.photos/944/332'], 'category': {'id': 3, 'name': 'sunt'}, 'tags': [{'id': 13, 'name': 'consectetur'}]}
+2026-12-20 11:28:18.809 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (67.2ms)
+2026-12-20 11:28:18.810 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/964323 | payload: None
+2026-12-20 11:28:18.878 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/964323 → 200 (67.6ms)

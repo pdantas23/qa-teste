@@ -1,6 +1,0 @@
-2026-12-19 11:20:03.825 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 914657, 'name': 'Maria Cecília', 'status': 'available', 'photoUrls': ['https://placekittens.com/144/295'], 'category': {'id': 10, 'name': 'omnis'}, 'tags': [{'id': 75, 'name': 'numquam'}]}
-2026-12-19 11:20:03.963 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (135.7ms)
-2026-12-19 11:20:03.964 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 914657, 'name': 'Stella', 'status': 'sold', 'photoUrls': ['https://picsum.photos/925/896']}
-2026-12-19 11:20:03.969 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (4.4ms)
-2026-12-19 11:20:03.970 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/914657 | payload: None
-2026-12-19 11:20:03.984 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/914657 → 200 (11.9ms)
