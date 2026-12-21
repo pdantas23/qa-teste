@@ -1,0 +1,4 @@
+2026-12-21 13:57:25.571 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 787638, 'name': 'Oliver', 'status': 'available', 'photoUrls': ['https://picsum.photos/776/849'], 'category': {'id': 9, 'name': 'doloribus'}, 'tags': [{'id': 4, 'name': 'animi'}]}
+2026-12-21 13:57:25.601 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (29.6ms)
+2026-12-21 13:57:25.601 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/787638 | payload: None
+2026-12-21 13:57:25.631 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/787638 → 200 (29.4ms)

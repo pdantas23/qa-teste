@@ -1,0 +1,6 @@
+2026-12-21 13:57:25.339 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 143379, 'name': 'Gael Henrique', 'status': 'available', 'photoUrls': ['https://placekittens.com/396/724'], 'category': {'id': 6, 'name': 'dolores'}, 'tags': [{'id': 61, 'name': 'enim'}]}
+2026-12-21 13:57:25.592 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (252.1ms)
+2026-12-21 13:57:25.593 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/143379 | payload: None
+2026-12-21 13:57:25.629 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/143379 → 200 (36.0ms)
+2026-12-21 13:57:25.631 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/143379 | payload: None
+2026-12-21 13:57:25.668 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/143379 → 200 (36.3ms)

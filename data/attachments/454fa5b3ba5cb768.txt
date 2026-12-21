@@ -1,7 +1,0 @@
-2026-12-20 11:28:18.733 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 12751, 'name': 'Marcelo', 'status': 'available', 'photoUrls': ['https://picsum.photos/247/134'], 'category': {'id': 6, 'name': 'cupiditate'}, 'tags': [{'id': 48, 'name': 'deserunt'}]}
-2026-12-20 11:28:18.798 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (63.7ms)
-2026-12-20 11:28:18.798 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/12751 | payload: None
-2026-12-20 11:28:18.862 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/12751 → 200 (63.9ms)
-2026-12-20 11:28:18.863 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/12751 | payload: None
-2026-12-20 11:28:18.927 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/12751 → 404 (63.7ms)
-2026-12-20 11:28:18.927 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

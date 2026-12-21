@@ -1,0 +1,6 @@
+2026-12-21 13:57:25.942 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/user/createWithList | payload: [{'id': 707796, 'username': 'lferreira899', 'firstName': 'Melina', 'lastName': 'Camargo', 'email': 'gomesnicolas@example.org', 'password': '%u@6StVmxIa(', 'phone': '98 3912-0780', 'userStatus': 1}, {'id': 437341, 'username': 'pedro-lucasfernandes417', 'firstName': 'Maysa', 'lastName': 'Pastor', 'email': 'fonsecaelisa@example.com', 'password': '*vCpgMtF7&nE', 'phone': '+55 43 6616-9694', 'userStatus': 1}]
+2026-12-21 13:57:25.983 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/user/createWithList → 200 (40.0ms)
+2026-12-21 13:57:25.983 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/lferreira899 | payload: None
+2026-12-21 13:57:26.023 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/lferreira899 → 200 (39.6ms)
+2026-12-21 13:57:26.024 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/user/pedro-lucasfernandes417 | payload: None
+2026-12-21 13:57:26.064 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/user/pedro-lucasfernandes417 → 200 (39.6ms)
