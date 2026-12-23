@@ -1,8 +1,0 @@
-2026-12-22 13:17:52.606 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 294694, 'name': 'Marcos Vinicius', 'status': 'available', 'photoUrls': ['https://picsum.photos/1007/648'], 'category': {'id': 1, 'name': 'itaque'}, 'tags': [{'id': 42, 'name': 'occaecati'}]}
-2026-12-22 13:17:52.642 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (34.8ms)
-2026-12-22 13:17:52.642 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 383850, 'petId': 294694, 'quantity': 2, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
-2026-12-22 13:17:52.678 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (34.8ms)
-2026-12-22 13:17:52.678 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/383850 | payload: None
-2026-12-22 13:17:52.713 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/383850 → 200 (34.5ms)
-2026-12-22 13:17:52.713 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/294694 | payload: None
-2026-12-22 13:17:52.749 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/294694 → 200 (35.1ms)
