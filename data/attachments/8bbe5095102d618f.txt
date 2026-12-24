@@ -1,0 +1,6 @@
+2026-12-24 13:02:32.972 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 872546, 'name': 'Pietro', 'status': 'available', 'photoUrls': ['https://placekittens.com/271/506'], 'category': {'id': 3, 'name': 'voluptas'}, 'tags': [{'id': 43, 'name': 'laborum'}]}
+2026-12-24 13:02:33.214 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (240.0ms)
+2026-12-24 13:02:33.215 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/872546 | payload: None
+2026-12-24 13:02:33.246 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/872546 → 200 (30.4ms)
+2026-12-24 13:02:33.248 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/872546 | payload: None
+2026-12-24 13:02:33.279 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/872546 → 200 (30.2ms)

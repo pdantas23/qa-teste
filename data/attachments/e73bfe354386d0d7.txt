@@ -1,7 +1,0 @@
-2026-12-23 12:57:28.460 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 999519, 'name': 'Lucas Gabriel', 'status': 'available', 'photoUrls': ['https://dummyimage.com/756x558'], 'category': {'id': 7, 'name': 'sunt'}, 'tags': [{'id': 16, 'name': 'officia'}]}
-2026-12-23 12:57:28.479 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (19.0ms)
-2026-12-23 12:57:28.480 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/999519 | payload: None
-2026-12-23 12:57:28.499 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/999519 → 200 (18.9ms)
-2026-12-23 12:57:28.500 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/999519 | payload: None
-2026-12-23 12:57:28.519 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/999519 → 404 (18.9ms)
-2026-12-23 12:57:28.519 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

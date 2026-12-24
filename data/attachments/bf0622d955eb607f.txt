@@ -1,0 +1,6 @@
+2026-12-24 13:02:32.974 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 278640, 'name': 'Fernando', 'status': 'available', 'photoUrls': ['https://dummyimage.com/341x303'], 'category': {'id': 4, 'name': 'quia'}, 'tags': [{'id': 48, 'name': 'iure'}]}
+2026-12-24 13:02:33.217 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (241.3ms)
+2026-12-24 13:02:33.218 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 278640, 'name': 'Gabriela', 'status': 'sold', 'photoUrls': ['https://picsum.photos/976/147']}
+2026-12-24 13:02:33.250 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (30.7ms)
+2026-12-24 13:02:33.251 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/278640 | payload: None
+2026-12-24 13:02:33.282 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/278640 → 200 (30.3ms)
