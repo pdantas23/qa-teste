@@ -1,8 +1,0 @@
-2026-12-24 13:02:33.341 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 938022, 'name': 'Isadora', 'status': 'available', 'photoUrls': ['https://picsum.photos/625/261'], 'category': {'id': 7, 'name': 'laudantium'}, 'tags': [{'id': 61, 'name': 'quisquam'}]}
-2026-12-24 13:02:33.375 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (32.7ms)
-2026-12-24 13:02:33.375 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 761099, 'petId': 938022, 'quantity': 4, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
-2026-12-24 13:02:33.409 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (32.9ms)
-2026-12-24 13:02:33.409 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/761099 | payload: None
-2026-12-24 13:02:33.442 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/761099 → 200 (32.7ms)
-2026-12-24 13:02:33.443 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/938022 | payload: None
-2026-12-24 13:02:33.476 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/938022 → 200 (32.7ms)

@@ -1,2 +1,0 @@
-2026-12-24 13:02:32.978 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 646447, 'name': 'Anthony', 'status': 'available', 'photoUrls': ['https://placekittens.com/119/436'], 'category': {'id': 9, 'name': 'aliquid'}, 'tags': [{'id': 41, 'name': 'in'}]}
-2026-12-24 13:02:33.201 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (221.8ms)

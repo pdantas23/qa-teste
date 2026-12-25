@@ -1,3 +1,0 @@
-2026-12-24 13:02:33.644 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/user/usuario_que_nao_existe_xyz_999 | payload: None
-2026-12-24 13:02:33.676 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/user/usuario_que_nao_existe_xyz_999 → 404 (30.7ms)
-2026-12-24 13:02:33.676 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"User not found"}
