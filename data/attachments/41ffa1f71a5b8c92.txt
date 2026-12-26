@@ -1,6 +1,0 @@
-2026-12-25 12:54:53.296 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 75781, 'name': 'Luiz Otávio', 'status': 'available', 'photoUrls': ['https://picsum.photos/20/2'], 'category': {'id': 5, 'name': 'ipsum'}, 'tags': [{'id': 63, 'name': 'facilis'}]}
-2026-12-25 12:54:53.635 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (335.1ms)
-2026-12-25 12:54:53.636 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 75781, 'name': 'Gabriel', 'status': 'sold', 'photoUrls': ['https://picsum.photos/480/53']}
-2026-12-25 12:54:53.709 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (71.9ms)
-2026-12-25 12:54:53.709 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/75781 | payload: None
-2026-12-25 12:54:53.782 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/75781 → 200 (72.3ms)

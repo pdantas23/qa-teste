@@ -1,0 +1,4 @@
+2026-12-26 12:14:29.976 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 433777, 'name': 'Maria Helena', 'status': 'available', 'photoUrls': ['https://placekittens.com/150/928'], 'category': {'id': 10, 'name': 'earum'}, 'tags': [{'id': 27, 'name': 'eius'}]}
+2026-12-26 12:14:30.037 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (61.1ms)
+2026-12-26 12:14:30.038 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/433777 | payload: None
+2026-12-26 12:14:30.099 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/433777 → 200 (60.9ms)

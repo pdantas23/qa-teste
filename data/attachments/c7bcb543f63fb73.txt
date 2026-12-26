@@ -1,0 +1,8 @@
+2026-12-26 12:14:30.062 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 500621, 'name': 'Thales', 'status': 'available', 'photoUrls': ['https://placekittens.com/669/930'], 'category': {'id': 3, 'name': 'dolore'}, 'tags': [{'id': 11, 'name': 'enim'}]}
+2026-12-26 12:14:30.127 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.5ms)
+2026-12-26 12:14:30.127 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 309985, 'petId': 500621, 'quantity': 4, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-26 12:14:30.192 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (64.5ms)
+2026-12-26 12:14:30.192 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/309985 | payload: None
+2026-12-26 12:14:30.257 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/309985 → 200 (64.6ms)
+2026-12-26 12:14:30.257 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/500621 | payload: None
+2026-12-26 12:14:30.323 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/500621 → 200 (65.1ms)
