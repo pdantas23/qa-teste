@@ -1,0 +1,11 @@
+2026-12-27 12:28:43.633 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 901414, 'name': 'Josué', 'status': 'available', 'photoUrls': ['https://placekittens.com/368/543'], 'category': {'id': 8, 'name': 'aliquam'}, 'tags': [{'id': 2, 'name': 'eligendi'}]}
+2026-12-27 12:28:43.638 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (4.7ms)
+2026-12-27 12:28:43.638 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 235029, 'petId': 901414, 'quantity': 2, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2026-12-27 12:28:43.643 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (4.4ms)
+2026-12-27 12:28:43.644 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/235029 | payload: None
+2026-12-27 12:28:43.649 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/235029 → 200 (4.4ms)
+2026-12-27 12:28:43.649 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/901414 | payload: None
+2026-12-27 12:28:43.654 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/901414 → 200 (4.3ms)
+2026-12-27 12:28:43.654 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/store/order/235029 | payload: None
+2026-12-27 12:28:43.659 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/store/order/235029 → 404 (4.4ms)
+2026-12-27 12:28:43.660 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Order not found"}

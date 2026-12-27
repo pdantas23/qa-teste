@@ -1,0 +1,4 @@
+2026-12-27 12:28:43.515 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 84754, 'name': 'Luiz Fernando', 'status': 'available', 'photoUrls': ['https://picsum.photos/481/671'], 'category': {'id': 2, 'name': 'distinctio'}, 'tags': [{'id': 19, 'name': 'labore'}]}
+2026-12-27 12:28:43.523 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (6.6ms)
+2026-12-27 12:28:43.523 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/84754 | payload: None
+2026-12-27 12:28:43.528 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/84754 → 200 (4.1ms)
