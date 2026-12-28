@@ -1,0 +1,7 @@
+2026-12-28 15:18:36.881 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 464686, 'name': 'Luigi', 'status': 'available', 'photoUrls': ['https://placekittens.com/415/24'], 'category': {'id': 1, 'name': 'occaecati'}, 'tags': [{'id': 97, 'name': 'voluptatum'}]}
+2026-12-28 15:18:36.922 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (40.6ms)
+2026-12-28 15:18:36.923 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/464686 | payload: None
+2026-12-28 15:18:36.964 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/464686 → 200 (41.2ms)
+2026-12-28 15:18:36.965 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/464686 | payload: None
+2026-12-28 15:18:37.006 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/464686 → 404 (40.6ms)
+2026-12-28 15:18:37.006 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

@@ -1,0 +1,6 @@
+2026-12-28 15:18:36.516 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 122362, 'name': 'Ravi Lucca', 'status': 'available', 'photoUrls': ['https://picsum.photos/266/658'], 'category': {'id': 5, 'name': 'sint'}, 'tags': [{'id': 77, 'name': 'commodi'}]}
+2026-12-28 15:18:36.778 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (261.3ms)
+2026-12-28 15:18:36.779 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 122362, 'name': 'Noah', 'status': 'sold', 'photoUrls': ['https://placekittens.com/11/92']}
+2026-12-28 15:18:36.819 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (38.5ms)
+2026-12-28 15:18:36.819 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/122362 | payload: None
+2026-12-28 15:18:36.858 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/122362 → 200 (38.3ms)

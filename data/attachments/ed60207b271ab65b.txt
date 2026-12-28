@@ -1,0 +1,4 @@
+2026-12-28 15:18:36.795 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 329484, 'name': 'Maria Isis', 'status': 'available', 'photoUrls': ['https://picsum.photos/194/244'], 'category': {'id': 10, 'name': 'tenetur'}, 'tags': [{'id': 14, 'name': 'perspiciatis'}]}
+2026-12-28 15:18:36.836 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (40.6ms)
+2026-12-28 15:18:36.836 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/329484 | payload: None
+2026-12-28 15:18:36.877 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/329484 → 200 (40.4ms)
