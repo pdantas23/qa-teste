@@ -1,6 +1,0 @@
-2026-12-28 15:18:36.517 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 590674, 'name': 'Fernando', 'status': 'available', 'photoUrls': ['https://dummyimage.com/655x52'], 'category': {'id': 9, 'name': 'velit'}, 'tags': [{'id': 39, 'name': 'voluptatibus'}]}
-2026-12-28 15:18:36.738 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (219.7ms)
-2026-12-28 15:18:36.739 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/590674 | payload: None
-2026-12-28 15:18:36.767 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/590674 → 200 (27.2ms)
-2026-12-28 15:18:36.769 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/590674 | payload: None
-2026-12-28 15:18:36.797 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/590674 → 200 (27.3ms)
