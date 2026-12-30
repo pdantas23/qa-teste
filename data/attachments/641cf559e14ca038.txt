@@ -1,2 +1,0 @@
-2026-12-29 14:22:02.048 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 373564, 'name': 'Juliana', 'status': 'available', 'photoUrls': ['https://picsum.photos/970/900'], 'category': {'id': 1, 'name': 'tempore'}, 'tags': [{'id': 30, 'name': 'recusandae'}]}
-2026-12-29 14:22:02.376 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (326.2ms)

@@ -1,6 +1,0 @@
-2026-12-29 14:22:02.049 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 708707, 'name': 'Ayla', 'status': 'available', 'photoUrls': ['https://placekittens.com/766/991'], 'category': {'id': 2, 'name': 'adipisci'}, 'tags': [{'id': 43, 'name': 'mollitia'}]}
-2026-12-29 14:22:02.333 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (282.2ms)
-2026-12-29 14:22:02.334 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/708707 | payload: None
-2026-12-29 14:22:02.366 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/708707 → 200 (31.4ms)
-2026-12-29 14:22:02.367 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/708707 | payload: None
-2026-12-29 14:22:02.396 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/708707 → 200 (28.3ms)
