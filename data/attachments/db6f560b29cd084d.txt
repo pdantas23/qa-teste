@@ -1,0 +1,2 @@
+2026-12-31 13:45:24.099 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 862084, 'name': 'Lívia', 'status': 'available', 'photoUrls': ['https://picsum.photos/286/688'], 'category': {'id': 3, 'name': 'neque'}, 'tags': [{'id': 25, 'name': 'provident'}]}
+2026-12-31 13:45:24.476 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (374.9ms)

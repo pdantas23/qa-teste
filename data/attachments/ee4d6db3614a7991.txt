@@ -1,0 +1,6 @@
+2026-12-31 13:45:24.118 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 752379, 'name': 'João Gabriel', 'status': 'available', 'photoUrls': ['https://placekittens.com/820/254'], 'category': {'id': 10, 'name': 'neque'}, 'tags': [{'id': 99, 'name': 'tenetur'}]}
+2026-12-31 13:45:24.481 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (362.1ms)
+2026-12-31 13:45:24.482 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → PUT https://petstore.swagger.io/v2/pet | payload: {'id': 752379, 'name': 'Enrico', 'status': 'sold', 'photoUrls': ['https://placekittens.com/608/7']}
+2026-12-31 13:45:24.549 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - PUT https://petstore.swagger.io/v2/pet → 200 (65.6ms)
+2026-12-31 13:45:24.549 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/752379 | payload: None
+2026-12-31 13:45:24.616 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/752379 → 200 (65.4ms)

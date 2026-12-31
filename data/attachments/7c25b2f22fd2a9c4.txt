@@ -1,4 +1,0 @@
-2026-12-30 13:29:52.754 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 284575, 'name': 'Stella', 'status': 'available', 'photoUrls': ['https://dummyimage.com/49x526'], 'category': {'id': 6, 'name': 'et'}, 'tags': [{'id': 85, 'name': 'accusantium'}]}
-2026-12-30 13:29:52.786 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (31.1ms)
-2026-12-30 13:29:52.786 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/284575 | payload: None
-2026-12-30 13:29:52.818 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/284575 → 200 (30.9ms)

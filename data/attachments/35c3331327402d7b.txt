@@ -1,0 +1,6 @@
+2026-12-31 13:45:24.099 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 467516, 'name': 'Lívia', 'status': 'available', 'photoUrls': ['https://dummyimage.com/824x874'], 'category': {'id': 9, 'name': 'eligendi'}, 'tags': [{'id': 58, 'name': 'adipisci'}]}
+2026-12-31 13:45:24.475 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (374.8ms)
+2026-12-31 13:45:24.476 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/467516 | payload: None
+2026-12-31 13:45:24.541 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/467516 → 200 (64.1ms)
+2026-12-31 13:45:24.544 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/467516 | payload: None
+2026-12-31 13:45:24.609 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/467516 → 200 (64.0ms)

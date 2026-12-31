@@ -1,6 +1,0 @@
-2026-12-30 13:29:52.492 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 451193, 'name': 'Maria Sophia', 'status': 'available', 'photoUrls': ['https://placekittens.com/136/596'], 'category': {'id': 8, 'name': 'inventore'}, 'tags': [{'id': 45, 'name': 'ratione'}]}
-2026-12-30 13:29:52.762 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (268.3ms)
-2026-12-30 13:29:52.763 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/451193 | payload: None
-2026-12-30 13:29:52.797 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/451193 → 200 (33.5ms)
-2026-12-30 13:29:52.799 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/451193 | payload: None
-2026-12-30 13:29:52.832 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/451193 → 200 (33.2ms)
