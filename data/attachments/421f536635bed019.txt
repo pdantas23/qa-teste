@@ -1,4 +1,0 @@
-2026-12-31 13:45:24.481 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 630521, 'name': 'Maria Helena', 'status': 'available', 'photoUrls': ['https://picsum.photos/62/664'], 'category': {'id': 10, 'name': 'ratione'}, 'tags': [{'id': 92, 'name': 'velit'}]}
-2026-12-31 13:45:24.547 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (64.5ms)
-2026-12-31 13:45:24.547 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/630521 | payload: None
-2026-12-31 13:45:24.613 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/630521 → 200 (64.3ms)

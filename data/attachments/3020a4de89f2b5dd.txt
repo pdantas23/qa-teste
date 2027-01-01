@@ -1,0 +1,7 @@
+2027-01-01 14:19:14.156 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 570084, 'name': 'Ravi', 'status': 'available', 'photoUrls': ['https://picsum.photos/934/961'], 'category': {'id': 2, 'name': 'optio'}, 'tags': [{'id': 45, 'name': 'id'}]}
+2027-01-01 14:19:14.224 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (66.2ms)
+2027-01-01 14:19:14.224 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/570084 | payload: None
+2027-01-01 14:19:14.290 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/570084 → 200 (65.9ms)
+2027-01-01 14:19:14.291 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/570084 | payload: None
+2027-01-01 14:19:14.357 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/570084 → 404 (65.9ms)
+2027-01-01 14:19:14.358 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

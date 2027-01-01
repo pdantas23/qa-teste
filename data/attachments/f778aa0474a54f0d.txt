@@ -1,0 +1,6 @@
+2027-01-01 14:19:13.701 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 365090, 'name': 'Pedro Henrique', 'status': 'available', 'photoUrls': ['https://placekittens.com/552/794'], 'category': {'id': 4, 'name': 'quos'}, 'tags': [{'id': 73, 'name': 'hic'}]}
+2027-01-01 14:19:14.009 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (305.7ms)
+2027-01-01 14:19:14.010 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/365090 | payload: None
+2027-01-01 14:19:14.075 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/365090 → 200 (64.5ms)
+2027-01-01 14:19:14.077 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/365090 | payload: None
+2027-01-01 14:19:14.142 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/365090 → 200 (64.6ms)
