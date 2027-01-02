@@ -1,0 +1,4 @@
+2027-01-02 12:52:52.596 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 114387, 'name': 'Henry Gabriel', 'status': 'available', 'photoUrls': ['https://picsum.photos/381/864'], 'category': {'id': 3, 'name': 'nam'}, 'tags': [{'id': 10, 'name': 'eum'}]}
+2027-01-02 12:52:52.606 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (8.5ms)
+2027-01-02 12:52:52.606 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/114387 | payload: None
+2027-01-02 12:52:52.615 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/114387 → 200 (8.6ms)

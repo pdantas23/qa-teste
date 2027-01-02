@@ -1,0 +1,2 @@
+2027-01-02 12:52:52.510 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 802242, 'name': 'Vitor', 'status': 'available', 'photoUrls': ['https://placekittens.com/257/260'], 'category': {'id': 1, 'name': 'repellendus'}, 'tags': [{'id': 78, 'name': 'commodi'}]}
+2027-01-02 12:52:52.588 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (76.5ms)

@@ -1,0 +1,7 @@
+2027-01-02 12:52:52.638 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 814463, 'name': 'Murilo', 'status': 'available', 'photoUrls': ['https://picsum.photos/904/7'], 'category': {'id': 4, 'name': 'eveniet'}, 'tags': [{'id': 79, 'name': 'minus'}]}
+2027-01-02 12:52:52.648 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (8.5ms)
+2027-01-02 12:52:52.648 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/814463 | payload: None
+2027-01-02 12:52:52.657 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/814463 → 200 (8.3ms)
+2027-01-02 12:52:52.657 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → GET https://petstore.swagger.io/v2/pet/814463 | payload: None
+2027-01-02 12:52:52.666 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - GET https://petstore.swagger.io/v2/pet/814463 → 404 (8.1ms)
+2027-01-02 12:52:52.667 +00:00 | WARNING  | core.api.base_client:_registrar_resposta:24 - Corpo da resposta: {"code":1,"type":"error","message":"Pet not found"}

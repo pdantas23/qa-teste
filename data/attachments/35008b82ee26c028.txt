@@ -1,4 +1,0 @@
-2027-01-01 14:19:14.019 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 794887, 'name': 'Valentina', 'status': 'available', 'photoUrls': ['https://placekittens.com/330/550'], 'category': {'id': 4, 'name': 'quos'}, 'tags': [{'id': 63, 'name': 'dicta'}]}
-2027-01-01 14:19:14.085 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (66.1ms)
-2027-01-01 14:19:14.086 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/794887 | payload: None
-2027-01-01 14:19:14.152 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/794887 → 200 (66.1ms)

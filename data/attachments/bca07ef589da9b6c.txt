@@ -1,0 +1,4 @@
+2027-01-02 12:52:52.615 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 534154, 'name': 'Maria Liz', 'status': 'available', 'photoUrls': ['https://dummyimage.com/259x49'], 'category': {'id': 5, 'name': 'asperiores'}, 'tags': [{'id': 29, 'name': 'natus'}]}
+2027-01-02 12:52:52.625 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (8.7ms)
+2027-01-02 12:52:52.625 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/534154 | payload: None
+2027-01-02 12:52:52.634 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/534154 → 200 (8.1ms)

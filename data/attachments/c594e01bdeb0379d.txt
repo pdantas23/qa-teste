@@ -1,0 +1,8 @@
+2027-01-02 12:52:52.658 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/pet | payload: {'id': 508590, 'name': 'Enzo', 'status': 'available', 'photoUrls': ['https://placekittens.com/367/430'], 'category': {'id': 4, 'name': 'neque'}, 'tags': [{'id': 43, 'name': 'vel'}]}
+2027-01-02 12:52:52.668 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/pet → 200 (8.8ms)
+2027-01-02 12:52:52.669 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → POST https://petstore.swagger.io/v2/store/order | payload: {'id': 161519, 'petId': 508590, 'quantity': 1, 'shipDate': '2025-12-01T00:00:00.000Z', 'status': 'placed', 'complete': False}
+2027-01-02 12:52:52.679 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - POST https://petstore.swagger.io/v2/store/order → 200 (8.8ms)
+2027-01-02 12:52:52.680 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/store/order/161519 | payload: None
+2027-01-02 12:52:52.690 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/store/order/161519 → 200 (9.0ms)
+2027-01-02 12:52:52.690 +00:00 | DEBUG    | core.api.base_client:_requisitar:28 - → DELETE https://petstore.swagger.io/v2/pet/508590 | payload: None
+2027-01-02 12:52:52.700 +00:00 | INFO     | core.api.base_client:_registrar_resposta:16 - DELETE https://petstore.swagger.io/v2/pet/508590 → 200 (9.0ms)
